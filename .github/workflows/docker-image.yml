@@ -25,6 +25,4 @@ jobs:
         context: .
         push: true
         tags: miljana25/spring-boot-app:latest
-        
-    
-      run: docker build . --file Dockerfile --tag my-image-name:$(date +%s)
+      
